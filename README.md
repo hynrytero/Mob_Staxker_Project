@@ -1,11 +1,17 @@
-<div align="center">
+# RoseStacker Console (Android)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An interactive Android (Kotlin + Jetpack Compose) simulation console, spawner condition tester, entity catalog, and `config.yml` workbench built from the RoseStacker Minecraft plugin's core rules and `entity_data.json` dataset.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **World Stack Simulator**: Simulate stacked entities, spawners, blocks, and ground items with live tick loops, merge-radius/chunk merging, multikill (`5`, `25%`, `5-50%`) and kill-entire-stack damage causes, loot approximation thresholds, and the Stack Tool compatibility comparator.
+- **Spawner Spawn Condition Diagnostics**: Live evaluation of RoseStacker's 16 spawn condition tags (`darkness`, `total-darkness`, `lightness`, `fluid`, `block`, `block-exception`, `above-sea-level`, `below-sea-level`, `above-y-axis`, `below-y-axis`, `biome`, `on-ground`, `air`, `skylight-access`, `no-skylight-access`, `max-nearby-entities`) against interactive world environment controls.
+- **Entity Registry (`entity_data.json`)**: Searchable catalog of all 75+ Minecraft entities shipped with RoseStacker.
+- **Configuration & YAML Generator**: Live editor for RoseStacker settings with instant `config.yml` preview and clipboard copy.
+- **Command Console (`/rs`)**: Interactive emulator supporting `/rs help`, `/rs stats`, `/rs give`, `/rs clearall`, `/rs stacktool`, and `/rs reload`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Build & Test
 
-</div>
+```bash
+gradle testDebugUnitTest assembleDebug
+```

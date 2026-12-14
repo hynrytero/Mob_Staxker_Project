@@ -1,0 +1,5 @@
+{
+  "name": "RoseStacker Console",
+  "description": "Interactive web simulation, spawner condition tester, mob catalog, and YAML configuration workbench for RoseStacker.",
+  "requestFramePermissions": []
+}
